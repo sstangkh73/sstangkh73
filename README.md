@@ -28,3 +28,9 @@ A STEM student who builds working tools: chat bots for small businesses, Google 
 ## 🧰 เครื่องมือที่ใช้ / Tech
 
 `Python` `JavaScript` `Node.js` `FastAPI` `Google Apps Script` `LINE Messaging API` `discord.py` `Claude / Anthropic API` `MuJoCo` `ROS` `Luau (Roblox)` `Git`
+
+## 📬 ติดต่อจ้างงาน / Contact
+
+- ✉️ Email: [chisanupong.injun@gmail.com](mailto:chisanupong.injun@gmail.com)
+- 📷 Instagram: [@csnp_stang](https://www.instagram.com/csnp_stang)
+- 💬 LINE ID: `stang73`
